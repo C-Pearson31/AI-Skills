@@ -18,7 +18,7 @@ Skills in this repo follow the [Claude Skills architecture](https://www.anthropi
 
 | Skill | What It Does | Trigger |
 |-------|-------------|---------|
-| [optimize-instructions](./optimize-instructions/) | Analyzes your correction history across all conversations and rewrites your Project instructions into a smarter, more precise version | *"review your instructions"*, *"run instruction audit"*, *"improve how you respond"* |
+| [optimize-instructions](./optimize-instructions/) | Audits a Project's memory, applies only the edits you approve, then rewrites the Project instructions from your correction history | *"optimize instructions"*, *"audit project memory"*, *"run instruction audit"* |
 
 ---
 
